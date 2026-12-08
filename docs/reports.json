@@ -2549,6 +2549,80 @@
    "k": "Advertencia",
    "d": "¿Cómo estará el clima en Ecuador este domingo 6 de diciembre? Inamhi mantiene activa la advertencia por lluvias",
    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRGR5WTR4d3Z3WXhHVHI4ZG1SN1ZFbm81UGppZEpNbnh2YmlockZvYlViYW5Yb0p1eU5Od1FkRWJNa05RR0NMVnAtME1qbnFaaXVoZFA3NnA1R1Jpb2k5d1lEZEZ1QXN0cmhKUHNwRWZJaWhYdDJYOUFCUUl1eUxSNS1ZcWNNSzZ3WllsZEUyT1BJU01pMnBiWXdOaWs5Q0czbDVEUzlZZTFpNWR2Ym52UXVHS1ppSVBPUGJVUXF2V1c3Q181RUF0TFRhX1h3OGNlOTF3ZzhQMFliaUh6YWxDdEdEMTF2VTNBSU1HWWZEV0dka3Zj?oc=5"
+  },
+  {
+   "m": "Machala Móvil",
+   "c": "Machala",
+   "t": "Tormentas eléctricas, Lluvias",
+   "k": "Advertencia",
+   "d": "¡Atención, Machala! Inamhi advierte lluvias fuertes y tormentas para este lunes",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGlhNGRQQ3h6c21hdXI3WUI5Z2lVMVVTeklKa2E3UV9NMEJ6V0JFemoyaTRPejBodXJFZ3VuaFNHUGJsVkFfX1VzM1NERVJJNm1rb0UxanktZEZueGdxdGNKaWlpN3B3SWhqZC1Id1ZIRkVjanVkcHNVdXRVaE1FMk5LLWxnQ2hyTmVQdS1qdVdpOHpJVndfRk82RTN4d21BcnVyNg?oc=5"
+  }
+ ],
+ "2026-12-07": [
+  {
+   "m": "El Comercio",
+   "c": "Quito",
+   "t": "Tormentas eléctricas, Lluvias",
+   "k": "Advertencia",
+   "d": "Quito bajo la lluvia, Inamhi advierte de tormentas en las próximas horas",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenBrWXFCX1Z0RWpsNzlXN0w4VERPX3FQdnZlcUVXRFY1SWFnQlBKWWF5aEtNdllxWk1sRThQcFh1OGszaW90XzkyenhUN2h3Y1dNZUxqN2Y4YlE4QnBvSHp0MWx0RVRNOXZhZnpKVVFtYTlfT1EwRXdSNDVhTHZRbWl0QktRemctVV9jY1ZPMmo4aW5CcnFMUFBvN1hIaHd0OHhBbFhxV0JrTzExTWFyYURqbnA1UGM?oc=5"
+  },
+  {
+   "m": "El Universo",
+   "c": "Quito, Pichincha",
+   "t": "Lluvias",
+   "k": "Pronóstico",
+   "d": "Inamhi prevé lluvias moderadas en Quito y seis cantones de Pichincha este lunes 7 de diciembre",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOTZLV19DWnFEVGpYdGt6em1IVjFjOWxiX3R5Y2ZUUGloQ1lVZUtsODJrSk1fMERnWWx2cGdRTVhKOGVJRzMwOUxBN010cl9Mbm0zTk1WSXg3dEd0VlJWaU5QTE9mQ3ZiNHZMQnR0MEx2UnpvWWg0WkdDVGJaQlBnSGtUYmhpTDhsOVdCT1hsTWZ6UUxaamhPVjloWno0MXVtQUZyZHlLNHRlY290X0NtRDljM0tOZ2t0a3YwTXdqNnBnSjRKbmYzQVdkR0hxamNkVHg3cjdnY0dQejjSAe8BQVVfeXFMTVlHNHNlbF80WUdXUVlTVGZ1YXZKVGdVLWlOaVo0aUtvSDhFRGYtblVubHp4NUQ2eDBvRG5CT2dSTVBiME9oQl9xNVNkODBVSGlCTzllN0wtUkZjMXZESWRNZVc2RWRvYURXTkEtOGxKaWUyS0dzS1hhTGxSR0F3VGFTNjJta0pST1VYM1NiM1B3c0RwUUxXTDNkd2dYa0Z4bXFnOWcwbTUxR1JRR2kxVm40b3VQdEt5RjZpV19RV2lfbmtSU3VvdnBTUWpIZThHUDMxTWJLenZ6Y3VzbFJnM0Q1UTJGTy1jVDV4bHMxQ0E?oc=5"
+  },
+  {
+   "m": "Vistazo",
+   "c": "Nacional",
+   "t": "Lluvias",
+   "k": "Pronóstico",
+   "d": "Clima en Ecuador lunes 7 de diciembre: el Inamhi pronostica lluvias en las cuatro regiones durante el día",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXRhTjRlYkJXWEhWalZmclU3bC1PNDdERllkRFRYX1pYQ3BhUzBRZUpLSldrOWlsV3M1OXJBcU9sSWJ0d0EyNHRjbHpLbUFxQ05yTjhFU29SSWJGMlh6T1VhQXRnekVPbi1tU09DT3lGTVplZDMyY0lQekt6cE9VODFCUl9NVGoybUFxX1Y4d0REa216TjQyMmVoeEIybENXS1Y4ZWtuMlZWYmlMemRxaDBOb1FGZzVWbk5NdlZuenRLOTMwVk9YU1F3bm9Qa2ktX1c1NFdzLTHSAd4BQVVfeXFMTTlreWJUdHlTTVEtalNmVHFhRTFYbVA5d0JubmZ3Zk1kSk1PSDhDNGpwX1Q0QWk0dmc5Y2JDWk56enptQk5Ycm5yOVFoSkFVclpoaHZBZ3Vtb25qRDR6WlFKR1RZWHptWmZuZHZHTFdoMVZGYUVpOUx1VUk5V01hdTVhLTYwTUxhX21YZVlqM3hjUkdhcGRlZkdOWEh2cjZmMm8wZHFfNGNpNURRTV96WmJPaFN2NWlISzI5clpXNDVycHhyZzJRZG93WG83YVFROHBod3lXLURETk5MS3NR?oc=5"
+  },
+  {
+   "m": "Ecuador 221",
+   "c": "Nacional",
+   "t": "Lluvias",
+   "k": "Advertencia",
+   "d": "Inamhi advierte lluvias fuertes en siete provincias del país hoy",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmpENlA0T3dXQVVraGdjX1dtcDRlVk44anYzemdXUTBhQllCWHduamRfd211OVVOdEVoaDdtRVVCNkVscldvZFI3c3AzNVZhZHhFUEZFSXdhY1NSSVljZC14R0dWams2RjBmdl9ReE1qckxBYk96dWVlMTQzUU40V3hadFFQbWxQUWFMUXNLd01PaWQydEE?oc=5"
+  },
+  {
+   "m": "Teleamazonas",
+   "c": "Nacional",
+   "t": "Tormentas eléctricas, Lluvias",
+   "k": "Pronóstico",
+   "d": "Inamhi pronostica lluvias moderadas y tormentas nocturnas hasta el miércoles 9 de diciembre",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzFzbkRoWFVhN1VwOGJTUUtabV9nUzVSZmRDZGVQTDJmdzVzYjdKclJZZVc0aDYwR1lzWTN6MUZrNE1JM291SzNGa3VsdWxFc2lnSldMMmtCRXhTdjlmX1E4VC1LUDVTendPVE5mWHVBbnNENEdCU0JPdFhUSWFLYXlxMDlDT2QyWERTZ3BVdnVnRERfX3R5d3NNYnd5Yl85bDUw?oc=5"
+  },
+  {
+   "m": "El Universo",
+   "c": "Nacional",
+   "t": "Otro",
+   "k": "Pronóstico",
+   "d": "Bananeros aportarán su red climática al Inamhi para fortalecer monitoreo en provincias vulnerables a El Niño",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWk5UUEo1QlU4S3dKZlc2b1BEcl82OUM2eU81c2tUZHZ2NDVLeXp3WDhPX0JmQUNfLWNKWDVNM2x0ZDVsdlVKb0g1eWE1ZWlxV0ZhS3hCRWdQVTZpNFpvRDNWOFFidTdWd21IX0NoTE9iWkREaHhLamh2VnVYdVJ4dF9teEFudktzMVM5d2kyYVRueTVFSDlrbG9hZ1dFMkx4OWJ1Sjlwc3ZKdUU5ZDQ3aS1tM2VpNjBHSGFj0gHPAUFVX3lxTE5qSGFzTmhrMkQ4NVNJUmpBRFdsT0UwaGd2NUJ0SXQ1bzRnMG9xTU0yQmJuTnFFdG1XcEF5YW5iNWJKWm1xSW5WREd6b0oySFNTN2l0S3RuTGlLazFtbVNPRG8xMm1VWkFXSWc0LS1sdkp5RFppYmh0bXI3UlpMUUo3MXJhMUI1OFR0WGMzWmhmRUxqQ0Y1QklUZk5wbVJpc3dtNFJuVFhGUGxyZzBJNTdHS3JXUGJzTFNGMi16RHgzNE83Uy1CdGVfanBjQkZISQ?oc=5"
+  },
+  {
+   "m": "El Comercio",
+   "c": "Nacional",
+   "t": "Lluvias",
+   "k": "Pronóstico",
+   "d": "Inamhi prevé lluvias moderadas y leves en gran parte del Ecuador",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGdDVHdhZGctd1BrU0FQVXlXM1djV3RVLTVIcllkT2xwVzg0SWtXNmtSY0IxYU53WkRXSHF1a09QSURGTEV2cjNfVE5RS0JJdHE4aGtJNG9TdDRFT0NoS0lOcnpGbE1TejdDSkZ3NjFoUlRwWXoySEFibjlwNXlubGJJcjFFMjB5LVV6M2t0M041dTRYTFJEU2dRV3M3MTlwSmhqMW54UDBMa0UycHB1bw?oc=5"
+  },
+  {
+   "m": "Panorama Ecuador",
+   "c": "Machala",
+   "t": "Otro",
+   "k": "Alerta",
+   "d": "Inamhi mantiene alerta en 12 provincias y suspenden clases en Machala",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2g2V1hYWVRXR3h3YXJlSWNtX0FMUm9WU1lkdnh3UkxRemRXdXVKa3hEVUxvT0V1TnpPX19Fa0ZfbmdDZDFpREY5OHJPWUpfZVlGV2tYYkpmWDhPNzF3TF96ZW5UZTlsY0lrZ0RmSmFEUUdCYTAzUlN2WHZUMzRWMmpQVVAweDVZNlRDM0xWUEpFZHM3N1lJbkNNMDl6QXlxSEktTDBmdWNGS1phSHB5enZB?oc=5"
   }
  ]
 }
